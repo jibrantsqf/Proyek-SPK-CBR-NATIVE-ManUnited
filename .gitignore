@@ -1,0 +1,10 @@
+# Abaikan folder environment
+venv/
+env/
+
+# Abaikan sampah cache Python
+__pycache__/
+*.pyc
+
+# Abaikan file sistem Mac/Windows
+.DS_Store

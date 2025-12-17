@@ -1,0 +1,91 @@
+Nama,Posisi,Usia,Tim Asal,Liga Asal,Tim Tujuan,Liga Tujuan,Musim,Biaya Transfer,Gol Sebelum Transfer,Assist Sebelum Transfer,Clean Sheet Sebelum Transfer,Menit Bermain,Hasil Transfer
+Fabien Barthez,Goalkeeper,29,Monaco,Ligue 1,Man Utd,Premier League,2000-2001,11700000.0,0,0,20,3591,Biasa Saja
+Juan Sebastián Verón,Central Midfield,26,Lazio,Serie A,Man Utd,Premier League,2001-2002,42600000.0,6,3,0,3207,Gagal
+Ruud van Nistelrooy,Centre-Forward,25,PSV Eindhoven,Eredivisie,Man Utd,Premier League,2001-2002,28500000.0,5,2,0,965,Sukses
+Diego Forlán,Second Striker,22,Independiente,Argentina,Man Utd,Premier League,2001-2002,11000000.0,13,0,0,2185,Gagal
+Roy Carroll,Goalkeeper,23,Wigan,England,Man Utd,Premier League,2001-2002,3000000.0,0,0,3,764,Biasa Saja
+Rio Ferdinand,Centre-Back,23,Leeds,Premier League,Man Utd,Premier League,2002-2003,46000000.0,1,0,21,4577,Sukses
+Kléberson,Central Midfield,24,Atlético-PR,Série A,Man Utd,Premier League,2003-2004,9300000.0,1,0,0,1846,Gagal
+Cristiano Ronaldo,Left Winger,18,Sporting CP,Liga NOS,Man Utd,Premier League,2003-2004,19000000.0,5,4,0,1401,Sukses
+Tim Howard,Goalkeeper,24,MetroStars,MLS,Man Utd,Premier League,2003-2004,4000000.0,0,0,6,1808,Biasa Saja
+Eric Djemba-Djemba,Defensive Midfield,22,FC Nantes,Ligue 1,Man Utd,Premier League,2003-2004,4500000.0,1,0,14,2918,Gagal
+Louis Saha,Centre-Forward,25,Fulham,Premier League,Man Utd,Premier League,2003-2004,15000000.0,15,0,0,1693,Biasa Saja
+Alan Smith,Centre-Forward,23,Leeds,Premier League,Man Utd,Premier League,2004-2005,9900000.0,9,1,0,3512,Biasa Saja
+Wayne Rooney,Centre-Forward,18,Everton,Premier League,Man Utd,Premier League,2004-2005,37000000.0,18,3,0,3739,Sukses
+Gabriel Heinze,Left-Back,26,Paris SG,Ligue 1,Man Utd,Premier League,2004-2005,10000000.0,3,0,15,3808,Sukses
+Edwin van der Sar,Goalkeeper,34,Fulham,Premier League,Man Utd,Premier League,2005-2006,4000000.0,0,0,8,3512,Sukses
+Ji-sung Park,Right Midfield,24,PSV Eindhoven,Eredivisie,Man Utd,Premier League,2005-2006,7300000.0,12,0,0,4729,Sukses
+Nemanja Vidic,Centre-Back,24,Spartak Moscow,Premier Liga,Man Utd,Premier League,2005-2006,10500000.0,3,0,15,1044,Sukses
+Patrice Evra,Left-Back,24,Monaco,Ligue 1,Man Utd,Premier League,2005-2006,8000000.0,1,0,13,1896,Sukses
+Michael Carrick,Central Midfield,25,Spurs,Premier League,Man Utd,Premier League,2006-2007,27200000.0,2,2,0,1786,Sukses
+Owen Hargreaves,Central Midfield,26,Bayern Munich,Bundesliga,Man Utd,Premier League,2007-2008,25000000.0,0,1,0,1919,Biasa Saja
+Nani,Left Winger,20,Sporting CP,Liga NOS,Man Utd,Premier League,2007-2008,25500000.0,7,1,0,3508,Sukses
+Anderson,Central Midfield,19,FC Porto,Liga NOS,Man Utd,Premier League,2007-2008,31500000.0,3,0,0,1234,Gagal
+Carlos Tévez,Centre-Forward,23,West Ham,Premier League,Man Utd,Premier League,2007-2008,12700000.0,17,1,0,2416,Sukses
+Dimitar Berbatov,Centre-Forward,27,Spurs,Premier League,Man Utd,Premier League,2008-2009,38000000.0,2,0,0,116,Sukses
+Antonio Valencia,Right Winger,23,Wigan,Premier League,Man Utd,Premier League,2009-2010,18900000.0,3,6,0,3013,Sukses
+Javier Hernández,Centre-Forward,22,Guadalajara,Mexico,Man Utd,Premier League,2010-2011,7500000.0,30,1,0,3217,Sukses
+Chris Smalling,Centre-Back,20,Fulham,Premier League,Man Utd,Premier League,2010-2011,8300000.0,0,0,5,1441,Biasa Saja
+Bebé,Left Winger,20,Vit. Guimarães,Liga NOS,Man Utd,Premier League,2010-2011,9000000.0,0,0,0,335,Gagal
+Anders Lindegaard,Goalkeeper,26,Aalesund,Eliteserien,Man Utd,Premier League,2010-2011,5000000.0,0,0,11,3029,Biasa Saja
+Phil Jones,Centre-Back,19,Blackburn,Premier League,Man Utd,Premier League,2011-2012,19300000.0,0,0,6,2295,Biasa Saja
+David de Gea,Goalkeeper,20,Atlético Madrid,LaLiga,Man Utd,Premier League,2011-2012,20000000.0,0,0,14,4410,Sukses
+Ashley Young,Left Winger,25,Aston Villa,Premier League,Man Utd,Premier League,2011-2012,18000000.0,11,9,0,3964,Biasa Saja
+Shinji Kagawa,Attacking Midfield,23,Bor. Dortmund,Bundesliga,Man Utd,Premier League,2012-2013,16000000.0,23,11,0,4145,Gagal
+Robin van Persie,Centre-Forward,29,Arsenal,Premier League,Man Utd,Premier League,2012-2013,30700000.0,45,11,0,5050,Sukses
+Wilfried Zaha,Right Winger,20,Crystal Palace,Championship,Man Utd,Premier League,2012-2013,11800000.0,8,8,0,4350,Gagal
+Marouane Fellaini,Central Midfield,25,Everton,Premier League,Man Utd,Premier League,2013-2014,32400000.0,1,0,0,392,Biasa Saja
+Juan Mata,Attacking Midfield,25,Chelsea,Premier League,Man Utd,Premier League,2013-2014,44730000.0,2,3,0,1262,Biasa Saja
+Luke Shaw,Left-Back,18,Southampton,Premier League,Man Utd,Premier League,2014-2015,37500000.0,0,1,17,3450,Biasa Saja
+Ander Herrera,Central Midfield,24,Athletic Bilbao,LaLiga,Man Utd,Premier League,2014-2015,36000000.0,5,5,0,2921,Biasa Saja
+Marcos Rojo,Centre-Back,24,Sporting CP,Liga NOS,Man Utd,Premier League,2014-2015,20000000.0,7,1,22,3620,Gagal
+Ángel Di María,Right Winger,26,Real Madrid,LaLiga,Man Utd,Premier League,2014-2015,75000000.0,12,24,0,4804,Gagal
+Daley Blind,Defensive Midfield,24,Ajax,Eredivisie,Man Utd,Premier League,2014-2015,17500000.0,1,0,15,387,Biasa Saja
+Radamel Falcao,Centre-Forward,28,Monaco,Ligue 1,Man Utd,Premier League,2014-2015,7600000.0,2,0,0,131,Gagal
+Memphis Depay,Left Winger,21,PSV Eindhoven,Eredivisie,Man Utd,Premier League,2015-2016,34000000.0,29,8,0,3977,Gagal
+Matteo Darmian,Right-Back,25,Torino,Serie A,Man Utd,Premier League,2015-2016,18000000.0,5,4,21,4563,Gagal
+Bastian Schweinsteiger,Central Midfield,30,Bayern Munich,Bundesliga,Man Utd,Premier League,2015-2016,9000000.0,5,7,0,2164,Gagal
+Morgan Schneiderlin,Defensive Midfield,25,Southampton,Premier League,Man Utd,Premier League,2015-2016,35000000.0,5,1,15,2950,Gagal
+Anthony Martial,Centre-Forward,19,Monaco,Ligue 1,Man Utd,Premier League,2015-2016,60000000.0,1,2,0,532,Biasa Saja
+Eric Bailly,Centre-Back,22,Villarreal,LaLiga,Man Utd,Premier League,2016-2017,38000000.0,1,0,17,3312,Gagal
+Henrikh Mkhitaryan,Attacking Midfield,27,Bor. Dortmund,Bundesliga,Man Utd,Premier League,2016-2017,42000000.0,26,31,0,4976,Gagal
+Paul Pogba,Central Midfield,23,Juventus,Serie A,Man Utd,Premier League,2016-2017,105000000.0,10,16,0,5118,Gagal
+Victor Lindelöf,Centre-Back,22,Benfica,Liga NOS,Man Utd,Premier League,2017-2018,35000000.0,2,0,29,4587,Biasa Saja
+Romelu Lukaku,Centre-Forward,24,Everton,Premier League,Man Utd,Premier League,2017-2018,84700000.0,32,9,0,3980,Gagal
+Nemanja Matic,Defensive Midfield,28,Chelsea,Premier League,Man Utd,Premier League,2017-2018,44700000.0,2,8,17,1670,Biasa Saja
+Alexis Sánchez,Left Winger,29,Arsenal,Premier League,Man Utd,Premier League,2017-2018,34000000.0,9,4,0,2068,Gagal
+Fred,Central Midfield,25,Shakhtar D.,Premier Liga,Man Utd,Premier League,2018-2019,59000000.0,4,7,0,3277,Biasa Saja
+Diogo Dalot,Right-Back,19,FC Porto,Liga NOS,Man Utd,Premier League,2018-2019,22000000.0,0,2,4,590,Biasa Saja
+Lee Grant,Goalkeeper,35,Stoke City,Premier League,Man Utd,Premier League,2018-2019,1700000.0,0,0,1,450,Biasa Saja
+Harry Maguire,Centre-Back,26,Leicester,Premier League,Man Utd,Premier League,2019-2020,87000000.0,3,0,11,3646,Gagal
+Bruno Fernandes,Attacking Midfield,25,Sporting CP,Liga NOS,Man Utd,Premier League,2019-2020,65000000.0,16,16,0,2898,Sukses
+Aaron Wan-Bissaka,Right-Back,21,Crystal Palace,Premier League,Man Utd,Premier League,2019-2020,55000000.0,0,3,14,3474,Biasa Saja
+Daniel James,Right Winger,21,Swansea,Championship,Man Utd,Premier League,2019-2020,17800000.0,6,8,0,2937,Biasa Saja
+Odion Ighalo,Centre-Forward,30,SH Shenhua,Super League,Man Utd,Premier League,2019-2020,12000000.0,16,1,0,1990,Biasa Saja
+Donny van de Beek,Central Midfield,23,Ajax,Eredivisie,Man Utd,Premier League,2020-2021,39000000.0,10,10,0,3346,Gagal
+Amad Diallo,Right Winger,18,Atalanta,Serie A,Man Utd,Premier League,2020-2021,21300000.0,0,0,0,37,Biasa Saja
+Alex Telles,Left-Back,27,FC Porto,Liga NOS,Man Utd,Premier League,2020-2021,15000000.0,2,2,1,257,Gagal
+Facundo Pellistri,Right Winger,18,Peñarol,Liga AUF,Man Utd,Premier League,2020-2021,8650000.0,0,2,0,1134,Gagal
+Edinson Cavani,Centre-Forward,33,Paris SG,Ligue 1,Man Utd,Premier League,2020-2021,0.0,9,2,0,1248,Biasa Saja
+Jadon Sancho,Right Winger,21,Bor. Dortmund,Bundesliga,Man Utd,Premier League,2021-2022,85000000.0,17,19,0,3407,Gagal
+Raphaël Varane,Centre-Back,28,Real Madrid,LaLiga,Man Utd,Premier League,2021-2022,40000000.0,2,0,24,4780,Biasa Saja
+Cristiano Ronaldo,Centre-Forward,36,Juventus,Serie A,Man Utd,Premier League,2021-2022,17000000.0,46,7,0,5006,Biasa Saja
+Tom Heaton,Goalkeeper,35,Aston Villa,Premier League,Man Utd,Premier League,2021-2022,0.0,0,0,4,1794,Biasa Saja
+Antony,Right Winger,22,Ajax,Eredivisie,Man Utd,Premier League,2022-2023,95000000.0,2,2,0,252,Gagal
+Casemiro,Defensive Midfield,30,Real Madrid,LaLiga,Man Utd,Premier League,2022-2023,70650000.0,2,3,25,4496,Sukses
+Lisandro Martínez,Centre-Back,24,Ajax,Eredivisie,Man Utd,Premier League,2022-2023,57370000.0,1,4,25,3277,Sukses
+Tyrell Malacia,Left-Back,22,Feyenoord,Eredivisie,Man Utd,Premier League,2022-2023,15000000.0,1,7,19,4803,Biasa Saja
+Christian Eriksen,Attacking Midfield,30,Brentford,Premier League,Man Utd,Premier League,2022-2023,0.0,3,5,0,1348,Biasa Saja
+Wout Weghorst,Centre-Forward,30,Burnley,Championship,Man Utd,Premier League,2022-2023,2830000.0,11,4,0,1522,Gagal
+Rasmus Højlund,Centre-Forward,20,Atalanta,Serie A,Man Utd,Premier League,2023-2024,77800000.0,16,2,0,2300,Biasa Saja
+Mason Mount,Attacking Midfield,24,Chelsea,Premier League,Man Utd,Premier League,2023-2024,67700000.0,4,3,0,2397,Gagal
+André Onana,Goalkeeper,27,Inter,Serie A,Man Utd,Premier League,2023-2024,50200000.0,0,0,19,4087,Gagal
+Sofyan Amrabat,Defensive Midfield,26,Fiorentina,Serie A,Man Utd,Premier League,2023-2024,10000000.0,0,1,24,4562,Gagal
+Altay Bayındır,Goalkeeper,25,Fenerbahçe,Süper Lig,Man Utd,Premier League,2023-2024,5000000.0,0,0,2,360,Biasa Saja
+Jonny Evans,Centre-Back,35,Leicester,Championship,Man Utd,Premier League,2023-2024,0.0,0,0,3,1474,Biasa Saja
+Leny Yoro,Centre-Back,18,Lille,Ligue 1,Man Utd,Premier League,2024-2025,62000000.0,3,0,20,3691,Biasa Saja
+Manuel Ugarte,Defensive Midfield,23,Paris SG,Ligue 1,Man Utd,Premier League,2024-2025,50000000.0,0,2,19,3562,Biasa Saja
+Matthijs de Ligt,Centre-Back,24,Bayern Munich,Bundesliga,Man Utd,Premier League,2024-2025,45000000.0,2,1,11,2184,Biasa Saja
+Joshua Zirkzee,Centre-Forward,23,Bologna,Serie A,Man Utd,Premier League,2024-2025,42500000.0,12,6,0,2935,Biasa Saja
+Patrick Dorgu,Left-Back,19,Lecce,Serie A,Man Utd,Premier League,2024-2025,30000000.0,4,1,6,2118,Biasa Saja
+Noussair Mazraoui,Right-Back,26,Bayern Munich,Bundesliga,Man Utd,Premier League,2024-2025,15000000.0,0,3,12,2300,Biasa Saja
